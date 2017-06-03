@@ -24,7 +24,7 @@ Once all edits are in and branch is passing all tests:
   * If the artifacts look OK, click the "Close" icon at the top. This can take a few minutes.
   * If this is successful, click the "Release" icon. This will set the stage for the release to be pushed to the central maven repos, which should happen in a few minutes but can take awhile.
 5. Test repo distribution
-  * You can check just on availability with the following command (where 1.0.0 is replaced by the actual version)
+  * You can check just on availability with the following command (where `1.0.0` is replaced by the actual version)
 ```bash
     $ mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.0
 ```
@@ -32,4 +32,4 @@ Once all edits are in and branch is passing all tests:
 ```bash
     $ mvn -U -f pom-repotest.xml -e test -Pco2
 ```
-  * (If this fails, check that `pom-repotest.xml` has been updated to expect the version of `stl-decomp-4j` that you're trying to test.)
+  (If this fails, check that `pom-repotest.xml` has been updated to expect the version of `stl-decomp-4j` that you're trying to test.)
