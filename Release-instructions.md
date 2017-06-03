@@ -20,4 +20,9 @@ Once all edits are in and branch is passing all tests:
   * Find entry in list. Will start look like `comgithubservicenow-1002 (com.github.servicenow)`
   * If the artifacts look OK, click the "Close" icon at the top. This can take a few minutes.
   * If this is successful, click the "Release" icon. This will set the stage for the release to be pushed to the central maven repos, which should happen in a few minutes but can take awhile.
-
+1. Test repo distribution
+  * You can check just on availability with the following command (where 1.0.0 is replaced by the actual version)
+```bash
+    mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.0
+```
+  
