@@ -32,4 +32,4 @@ Once all edits are in and branch is passing all tests:
 ```bash
     $ mvn -U -f pom-repotest.xml -e test -Pco2
 ```
-  (If this fails, check that `pom-repotest.xml` has been updated to expect the version of `stl-decomp-4j` that you're trying to test.)
+  * (If this fails, check that `pom-repotest.xml` has been updated to expect the version of `stl-decomp-4j` that you're trying to test.)
