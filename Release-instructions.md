@@ -5,15 +5,15 @@ Once all edits are in and branch is passing all tests:
   * Edit the `pom.xml` file to change from SNAPSHOT to RC version.
   * Commit and push:
 ```bash
-    git add pom.xml
-    git ci -m"1.0.0-RC1"
-    git push origin releases/v1.0.0
+    $ git add pom.xml
+    $ git ci -m"1.0.0-RC1"
+    $ git push origin releases/v1.0.0
 ```
   * Check travis-ci build (should succeed since this should only be a version change)
 3. Tag version
 ```bash
-    git tag -a 1.0.0 -m"1.0.0"
-    git push origin --tags
+    $ git tag -a 1.0.0 -m"1.0.0"
+    $ git push origin --tags
 ```
 4. Release from Nexus
   * Log into `https://oss.sonatype.org/#stagingRepositories`
@@ -26,6 +26,10 @@ Once all edits are in and branch is passing all tests:
 5. Test repo distribution
   * You can check just on availability with the following command (where 1.0.0 is replaced by the actual version)
 ```bash
-    mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.0
+    $ mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.0
 ```
-  
+  * Once this succeeds, you can do a test build of `StlPerfTest` referencing the remote version as follows:
+```bash
+    $ mvn -U -f pom-repotest.xml -e test -Pco2
+```
+  * (If this fails, check that `pom-repotest.xml` has been updated to expect the version of `stl-decomp-4j` that you're trying to test.)
