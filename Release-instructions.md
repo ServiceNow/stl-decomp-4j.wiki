@@ -1,7 +1,7 @@
 Once all edits are in and branch is passing all tests:
 
 1. Create a releases branch; e.g. `git checkout -b releases/v1.0.0`
-1. Update Version
+2. Update Version
   * Edit the `pom.xml` file to change from SNAPSHOT to RC version.
   * Commit and push:
 ```bash
@@ -10,17 +10,17 @@ Once all edits are in and branch is passing all tests:
     git push origin releases/v1.0.0
 ```
   * Check travis-ci build (should succeed since this should only be a version change)
-1. Tag version
+3. Tag version
 ```bash
     git tag -a 1.0.0 -m"1.0.0"
     git push origin --tags
 ```
-1. Release from Nexus
+4. Release from Nexus
   * Log into `https://oss.sonatype.org/#stagingRepositories`
   * Find entry in list. Will start look like `comgithubservicenow-1002 (com.github.servicenow)`
   * If the artifacts look OK, click the "Close" icon at the top. This can take a few minutes.
   * If this is successful, click the "Release" icon. This will set the stage for the release to be pushed to the central maven repos, which should happen in a few minutes but can take awhile.
-1. Test repo distribution
+5. Test repo distribution
   * You can check just on availability with the following command (where 1.0.0 is replaced by the actual version)
 ```bash
     mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.0
