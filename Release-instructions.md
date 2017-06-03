@@ -17,7 +17,7 @@ Once all edits are in and branch is passing all tests:
 ```
 4. Release from Nexus
   * Log into `https://oss.sonatype.org/#stagingRepositories`
-  * Find entry in list. Will start look like 
+  * Find entry in list. Will look like 
 ```
     comgithubservicenow-1002 (com.github.servicenow)
 ```
