@@ -13,7 +13,7 @@ Once all edits are in and branch is passing all tests:
     $ git push origin releases/v1.0.0
 ```
   * Check travis-ci build (should succeed since this should only be a version change)
-3. Tag version
+3. Tag version. Pushing the tag will trigger the official release build on travis-ci.
 ```bash
     $ git tag -a 1.0.0 -m"1.0.0"
     $ git push origin --tags
