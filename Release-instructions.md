@@ -1,6 +1,9 @@
 Once all edits are in and branch is passing all tests:
 
-1. Create a releases branch; e.g. `git checkout -b releases/v1.0.0`
+1. Create a releases branch; e.g.
+```bash
+    git checkout -b releases/v1.0.0
+```
 2. Update Version
   * Edit the `pom.xml` file to change from SNAPSHOT to RC version.
   * Commit and push:
