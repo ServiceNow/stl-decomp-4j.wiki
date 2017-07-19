@@ -6,9 +6,11 @@ Once all edits are in and branch is passing all tests:
 ```
 2. Update Version
   * Edit the `pom.xml` file to change from SNAPSHOT to RC version.
+  * Edit `README.md` and `examples/StlPerfTest/pom-repotest.xml` to update dependency version.
   * Commit and push:
 ```bash
     $ git add pom.xml
+    $ # ditto for README.md and pom-repotest.xml
     $ git ci -m"1.0.0-RC1"
     $ git push origin releases/v1.0.0
 ```
