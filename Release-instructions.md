@@ -2,17 +2,17 @@ Once all edits are in and branch is passing all tests:
 
 1. Create a releases branch; e.g.
 ```bash
-    $ git checkout -b releases/v1.0.0
+    $ git checkout -b releases/v1.0.4
 ```
 2. Update Version
   * Edit the `pom.xml` file to change from SNAPSHOT to RC version.
   * Edit `examples/StlDemoRestServer/pom.xml` and `examples/StlPerfTest/pom.xml` to update version and change SNAPSHOT dependency to RC dependency.		
 ```xml
-      <version>1.0-SNAPSHOT</version>
+      <version>1.0.4-SNAPSHOT</version>
 ```
 to
 ```xml
-      <version>1.0.2-RC</version>
+      <version>1.0.4-RC</version>
 ```
   * Build and run tests with `mvn clean install -Dgpg.skip=true`
   * Edit `README.md` and `examples/StlPerfTest/pom-repotest.xml` to update dependency version.
@@ -20,13 +20,13 @@ to
 ```bash
     $ git add pom.xml
     $ # ditto for README.md and pom-repotest.xml
-    $ git ci -m"1.0.0-RC1"
-    $ git push origin releases/v1.0.0
+    $ git ci -m"1.0.4-RC1"
+    $ git push origin releases/v1.0.4
 ```
   * Check travis-ci build (should succeed since this should only be a version change)
 3. Tag version. Pushing the tag will trigger the official release build on travis-ci.
 ```bash
-    $ git tag -a 1.0.0 -m"1.0.0"
+    $ git tag -a 1.0.4 -m"1.0.4"
     $ git push origin --tags
 ```
 4. Release from Nexus
@@ -38,9 +38,9 @@ to
   * If the artifacts look OK, click the "Close" icon at the top. This can take a few minutes.
   * If this is successful, click the "Release" icon. This will set the stage for the release to be pushed to the central maven repos, which should happen in a few minutes but can take awhile.
 5. Test repo distribution
-  * You can check just on availability with the following command (where `1.0.0` is replaced by the actual version)
+  * You can check just on availability with the following command (where `1.0.4` is replaced by the actual version)
 ```bash
-    $ mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.0
+    $ mvn dependency:get -Dartifact=com.github.servicenow.stl4j:stl-decomp-4j:1.0.4
 ```
   * Once this succeeds, you can do a test build of `StlPerfTest` referencing the remote version as follows:
 ```bash
