@@ -19,7 +19,7 @@ to
   * Commit and push:
 ```bash
     $ git add pom.xml
-    $ # ditto for README.md and pom-repotest.xml
+    $ # ditto for README.md, example pom.xml files and pom-repotest.xml
     $ git ci -m"1.0.4-RC1"
     $ git push origin releases/v1.0.4
 ```
