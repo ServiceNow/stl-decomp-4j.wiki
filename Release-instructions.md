@@ -15,7 +15,7 @@ to
       <version>1.0.4-RC</version>
 ```
   * Build and run tests with `mvn clean install -Dgpg.skip=true`
-  * Edit `README.md` and `examples/StlPerfTest/pom-repotest.xml` to update dependency version to the release version (e.g. 1.0.4).
+  * Edit `README.md` and `examples/StlPerfTest/pom-repotest.xml` to update dependency version to the release version (e.g. `1.0.4`).
   * Commit and push:
 ```bash
     $ git add pom.xml
