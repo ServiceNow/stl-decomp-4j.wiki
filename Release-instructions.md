@@ -35,7 +35,7 @@ to
 ```
     comgithubservicenow-1002 (com.github.servicenow)
 ```
-  * *Don't try to use the "artifact search" on the left to find this. You can use the search dialog in the upper right to narrow the list.*
+  * *Don't try to use the "artifact search" on the left to find this. That will take you to the wrong list. You can use the search dialog in the upper right to narrow the list.*
   * If the artifacts look OK, click the "Close" icon at the top. This can take a few minutes.
   * If this is successful, click the "Release" icon. This will set the stage for the release to be pushed to the central maven repos, which should happen in a few minutes but can take awhile.
 5. Test repo distribution
