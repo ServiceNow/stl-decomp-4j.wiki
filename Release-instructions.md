@@ -48,7 +48,7 @@ to
     $ mvn -U -f pom-repotest.xml -e test -Pco2
 ```
   * (If this fails, check that `pom-repotest.xml` has been updated to expect the version of `stl-decomp-4j` that you're trying to test.)
-6. Merge dependency changes back to master so github `README.md` is up-to-date. Typically includes files like:
+6. Merge dependency changes back to master so github `README.md` is up-to-date and the pom files are pushed forward to the next planned version (e.g. 1.0.5-SNAPSHOT if we just released 1.0.4).
 ```
 $ git status --short
  M README.md
