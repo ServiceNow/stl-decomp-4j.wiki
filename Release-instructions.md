@@ -51,9 +51,9 @@ to
 6. Merge dependency changes back to master so github `README.md` is up-to-date. Typically includes files like:
 ```
 $ git status --short
- M ../../README.md
- M pom.xml
- M ../StlPerfTest/pom.xml
- M ../../stl-decomp-4j/pom.xml
+ M README.md
+ M examples/StlDemoRestServer/pom.xml
+ M examples/StlPerfTest/pom.xml
+ M stl-decomp-4j/pom.xml
 ```
    Check on github.
